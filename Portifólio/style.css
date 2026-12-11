@@ -1,0 +1,409 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    background: #F5F3E9;
+    color: #344532;
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Times New Roman', Georgia, serif;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    padding: 15px 30px;
+    background: #526B50;
+    color: #F5F3E9;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.cabecalho h1 {
+    margin: 10px;
+}
+
+.usuario img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* INTRODUÇÃO */
+
+.introducao {
+    width: 85%;
+    min-height: 250px;
+    padding: 50px;
+    margin: 40px auto;
+    border-radius: 50%;
+    background: #8CA683;
+    color: #344532;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.identificacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.identificacao h2 {
+    margin: 0;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.conteudo {
+    width: 90%;
+    margin: 20px auto;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+/* MENU LATERAL */
+
+aside {
+    width: 25%;
+    padding: 20px;
+    background: #526B50;
+    color: #F5F3E9;
+    border-radius: 15px;
+    height: fit-content;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu a {
+    color: #D9EACF;
+    text-decoration: none;
+    padding: 5px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: white;
+    transform: translateX(5px);
+}
+
+.menu a:focus-visible,
+.contato a:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+/* CARTÃO LATERAL */
+
+.cartao-lateral {
+    margin-top: 35px;
+    padding: 15px;
+    background: #8CA683;
+    color: #344532;
+    border-radius: 12px;
+    line-height: 1.5;
+}
+
+.cartao-lateral h3 {
+    margin-top: 0;
+}
+
+.cartao-lateral hr {
+    border: 1px solid #526B50;
+}
+
+/* ÁREA PRINCIPAL */
+
+.principal {
+    width: 75%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blocoInfo {
+    width: 100%;
+    padding: 25px;
+    background: #D9EACF;
+    color: #344532;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.textoInfo {
+    display: flex;
+    line-height: 1.6;
+}
+
+/* HABILIDADES */
+
+.habilidades {
+    width: 100%;
+}
+
+.cartoes {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.cartao {
+    background: #8CA683;
+    color: #344532;
+    padding: 15px;
+    border-radius: 15px;
+    flex: 1 1 130px;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 230px;
+    transition: 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-5px);
+}
+
+.cartao h3 {
+    color: #344532;
+}
+
+.cartao img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+}
+
+.cartao p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* FORMAÇÃO */
+
+.formacao {
+    width: 100%;
+    padding: 25px;
+    background: #D9EACF;
+    color: #344532;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item-formacao {
+    padding: 15px;
+    border-radius: 10px;
+    background: #8CA683;
+}
+
+.item-formacao h4 {
+    color: #344532;
+    margin: 0 0 8px;
+}
+
+.item-formacao p {
+    margin: 5px 0;
+}
+
+/* PROJETOS */
+
+.secaoProjetos {
+    width: 90%;
+    margin: 40px auto;
+}
+
+.listaProjetos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.projeto {
+    width: 100%;
+    min-height: 300px;
+    background: #D9EACF;
+    color: #344532;
+    padding: 40px;
+    border-radius: 15px;
+    margin-top: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+
+
+.projeto img {
+    width: 300px;
+    max-width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.descricaoProjeto {
+    line-height: 1.6;
+}
+
+.descricaoProjeto span {
+    font-weight: bold;
+}
+
+/* CONTATO */
+
+.contato {
+    width: 90%;
+    margin: 40px auto;
+    padding: 30px;
+    background: #526B50;
+    color: #F5F3E9;
+    border-radius: 15px;
+}
+
+.contato a {
+    color: #D9EACF;
+}
+
+.contato a:hover {
+    color: white;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #526B50;
+    color: #F5F3E9;
+    padding: 20px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .introducao {
+        width: 90%;
+        min-height: 220px;
+        padding: 30px;
+        border-radius: 30px;
+    }
+
+    .conteudo {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .principal {
+        width: 100%;
+    }
+
+    .cartao {
+        flex: 1 1 200px;
+    }
+
+    .projeto {
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .projeto img {
+        width: 100%;
+        max-height: 220px;
+    }
+
+}
+
+@media (max-width: 390px) {
+
+    .cabecalho {
+        padding: 10px 15px;
+    }
+
+    .cabecalho h1 {
+        font-size: 22px;
+    }
+
+    .introducao {
+        padding: 20px;
+    }
+
+    .introducao h1 {
+        font-size: 25px;
+    }
+
+    .identificacao h2 {
+        font-size: 18px;
+    }
+
+    .conteudo,
+    .secaoProjetos,
+    .contato {
+        width: 94%;
+    }
+
+    .cartao {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .projeto {
+        padding: 20px;
+    }
+
+    .blocoInfo,
+    .formacao,
+    .contato {
+        padding: 20px;
+    }
+
+}
